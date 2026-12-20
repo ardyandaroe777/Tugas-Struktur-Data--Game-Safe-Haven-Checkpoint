@@ -7,9 +7,9 @@ Program console C++ yang mereplikasi mekanik **Safe Haven & Checkpoint** dari ga
 ## Identitas
 | | |
 |---|---|
-| Nama | [Nama] |
-| NIM | [NIM] |
-| Kelas | [Kelas] |
+| Nama |Anastasius Sentya Kurnia Ardyandaru |
+| NIM | 103042310093 |
+| Kelas | STRUKTUR DATA BS1IF-49-PJJ-03 |
 
 
 ## Deskripsi
