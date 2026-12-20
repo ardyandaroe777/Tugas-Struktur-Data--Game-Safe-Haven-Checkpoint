@@ -10,7 +10,7 @@ Program console C++ yang mereplikasi mekanik **Safe Haven & Checkpoint** dari ga
 | Nama | [Nama] |
 | NIM | [NIM] |
 | Kelas | [Kelas] |
-| Pengerjaan | Mandiri |
+
 
 ## Deskripsi
 Di Alan Wake, area yang bercahaya menjadi tempat aman sekaligus checkpoint. Jika pemain mati, ia muncul kembali di checkpoint terakhir.
@@ -46,13 +46,6 @@ Semua struktur data ditulis sendiri dengan pointer, tanpa container STL.
 | `game.cpp` | Implementasi primitif Graph, primitif Stack, dan subprogram mekanik |
 | `main.cpp` | Data awal peta dan menu console |
 
-## Cara Menjalankan
-**Dengan g++ (Windows MinGW / Linux / macOS):**
-```
-g++ -o game main.cpp game.cpp
-./game        # Linux/macOS
-game.exe      # Windows
-```
 
 **Dengan Code::Blocks / Dev-C++:** buat project console C++ baru, tambahkan ketiga file, lalu Build & Run.
 
